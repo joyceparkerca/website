@@ -26,40 +26,34 @@
       ]
     }
   ],
-  "redirects": [
+  "rewrites": [
     {
       "source": "/hsk1",
-      "destination": "/hsk1/",
-      "permanent": true
+      "destination": "https://trungvancantho-hsk1.vercel.app/"
     },
-    {
-      "source": "/hsk2",
-      "destination": "/hsk2/",
-      "permanent": true
-    },
-    {
-      "source": "/hsk31",
-      "destination": "/hsk31/",
-      "permanent": true
-    },
-    {
-      "source": "/hsk32",
-      "destination": "/hsk32/",
-      "permanent": true
-    }
-  ],
-  "rewrites": [
     {
       "source": "/hsk1/:path*",
       "destination": "https://trungvancantho-hsk1.vercel.app/:path*"
+    },
+    {
+      "source": "/hsk2",
+      "destination": "https://trungvancantho-hsk2.vercel.app/"
     },
     {
       "source": "/hsk2/:path*",
       "destination": "https://trungvancantho-hsk2.vercel.app/:path*"
     },
     {
+      "source": "/hsk31",
+      "destination": "https://trungvancantho-hsk31.vercel.app/"
+    },
+    {
       "source": "/hsk31/:path*",
       "destination": "https://trungvancantho-hsk31.vercel.app/:path*"
+    },
+    {
+      "source": "/hsk32",
+      "destination": "https://trungvancantho-hsk32.vercel.app/"
     },
     {
       "source": "/hsk32/:path*",
