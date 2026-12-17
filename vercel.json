@@ -32,7 +32,7 @@
     },
     {
       "source": "/trangthi/admin",
-      "destination": "https://thi-trungvan.vercel.app/admin.html"
+      "destination": "https://thi-trungvan.vercel.app/admin"
     },
     {
       "source": "/trangthi/:path*",
