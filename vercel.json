@@ -1,4 +1,5 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
@@ -26,6 +27,38 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/hsk1",
+      "destination": "https://trungvancantho-hsk1.vercel.app/"
+    },
+    {
+      "source": "/hsk1/:path*",
+      "destination": "https://trungvancantho-hsk1.vercel.app/:path*"
+    },
+    {
+      "source": "/hsk2",
+      "destination": "https://trungvancantho-hsk2.vercel.app/"
+    },
+    {
+      "source": "/hsk2/:path*",
+      "destination": "https://trungvancantho-hsk2.vercel.app/:path*"
+    },
+    {
+      "source": "/hsk31",
+      "destination": "https://trungvancantho-hsk31.vercel.app/"
+    },
+    {
+      "source": "/hsk31/:path*",
+      "destination": "https://trungvancantho-hsk31.vercel.app/:path*"
+    },
+    {
+      "source": "/hsk32",
+      "destination": "https://trungvancantho-hsk32.vercel.app/"
+    },
+    {
+      "source": "/hsk32/:path*",
+      "destination": "https://trungvancantho-hsk32.vercel.app/:path*"
+    },
     {
       "source": "/trangthi",
       "destination": "https://thi-trungvan.vercel.app/"
